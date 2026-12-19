@@ -16,6 +16,28 @@ Built with **C# and Windows Forms (.NET 8)** on top of a **SQL Server** database
 - Lending report and return report
 - All data stored in SQL Server, with stored procedures for the main operations
 
+## Screenshots
+
+![Login](screenshots/01-login.png)
+
+*Login screen*
+
+![Main menu](screenshots/02-menu.png)
+
+*Main menu — all modules open inside the main window*
+
+| Add book | Browse books | Add student |
+|----------|--------------|-------------|
+| ![Shto Libër](screenshots/03-shto-libra.png) | ![Shfleto Libër](screenshots/04-shfleto-libra.png) | ![Shto Studentë](screenshots/05-shto-student.png) |
+
+| View students | Lend book | Return book |
+|----------------|-----------|-------------|
+| ![Shfaq Studentë](screenshots/06-shfaq-student.png) | ![Huazo Libër](screenshots/07-huazo-libra.png) | ![Kthe Libër](screenshots/08-kthe-libra.png) |
+
+| Lending report | Return report |
+|-----------------|---------------|
+| ![Raport Huazimi](screenshots/09-raport-huazimi.png) | ![Raport Kthimi](screenshots/10-raport-kthimi.png) |
+
 ## Tech stack
 
 | Area | Technology |

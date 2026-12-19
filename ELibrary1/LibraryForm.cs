@@ -13,9 +13,26 @@ namespace ELibrary1
 {
     public partial class LibraryForm : Form
     {
+        private Form _openForm;
+
         public LibraryForm()
         {
             InitializeComponent();
+            label2.Visible = false;
+        }
+
+        private void ShowChild(Form f)
+        {
+            _openForm?.Close();
+            f.TopLevel = false;
+            f.FormBorderStyle = FormBorderStyle.FixedToolWindow;
+            f.StartPosition = FormStartPosition.Manual;
+            f.Location = new Point(
+                (pictureBox1.ClientSize.Width - f.Width) / 2,
+                (pictureBox1.ClientSize.Height - f.Height) / 2);
+            pictureBox1.Controls.Add(f);
+            f.Show();
+            _openForm = f;
         }
 
         private void label2_Click(object sender, EventArgs e)
@@ -34,50 +51,42 @@ namespace ELibrary1
 
         private void button1_Click(object sender, EventArgs e)
         {
-            ShtoLibra f = new ShtoLibra();
-            f.Show();
+            ShowChild(new ShtoLibra());
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            ShfletoLibra vb = new ShfletoLibra();
-            vb.Show();
+            ShowChild(new ShfletoLibra());
         }
 
         private void button8_Click(object sender, EventArgs e)
         {
-            ShtoStudente shs = new ShtoStudente();
-            shs.Show();
+            ShowChild(new ShtoStudente());
         }
 
         private void button4_Click(object sender, EventArgs e)
         {
-            ShfaqStudente shs = new ShfaqStudente();
-            shs.Show();
+            ShowChild(new ShfaqStudente());
         }
 
         private void button5_Click(object sender, EventArgs e)
         {
-            HuazoLibra hl = new HuazoLibra();
-            hl.Show();
+            ShowChild(new HuazoLibra());
         }
 
         private void button6_Click(object sender, EventArgs e)
         {
-            KtheLibra kl = new KtheLibra();
-            kl.Show();
+            ShowChild(new KtheLibra());
         }
 
         private void button3_Click(object sender, EventArgs e)
         {
-            RaportHuazimi rh = new RaportHuazimi();
-            rh.Show();
+            ShowChild(new RaportHuazimi());
         }
 
         private void button7_Click(object sender, EventArgs e)
         {
-            RaportKthimi rk = new RaportKthimi();
-            rk.Show();
+            ShowChild(new RaportKthimi());
         }
 
         private void LibraryForm_FormClosing(object sender, FormClosingEventArgs e)

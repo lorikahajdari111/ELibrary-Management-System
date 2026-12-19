@@ -58,9 +58,11 @@
             // 
             pictureBox1.BackColor = SystemColors.ScrollBar;
             pictureBox1.Image = Properties.Resources.Bibloteka;
-            pictureBox1.Location = new Point(266, 136);
+            pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            pictureBox1.Location = new Point(270, 140);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(997, 648);
+            pictureBox1.Size = new Size(1370, 814);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 2;
             pictureBox1.TabStop = false;
             // 
@@ -189,7 +191,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ScrollBar;
-            ClientSize = new Size(1256, 777);
+            ClientSize = new Size(1660, 970);
             Controls.Add(label2);
             Controls.Add(button8);
             Controls.Add(button7);
