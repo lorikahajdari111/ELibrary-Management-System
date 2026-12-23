@@ -1,4 +1,4 @@
-# E-Library Management System (SMELEB)
+# E-Library Management System 
 
 A Windows desktop application for managing a digital library: adding and browsing books, registering students, lending and returning books, and generating lending / return reports.
 
